@@ -36,6 +36,6 @@ I build modern AI-powered websites, responsive landing pages, and business web a
 ### 📫 Connect With Me
 - GitHub: https://github.com/zehraaisolutions-sudo
 - LinkedIn: www.linkedin.com/in/zehra-ai-solutions-7a7200428
-- Portfolio: 
+- Portfolio:https://aipowered-showcase.lovable.app/
 
 ⭐ Open to freelance projects and collaborations.
